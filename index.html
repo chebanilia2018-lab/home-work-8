@@ -4,71 +4,25 @@
 <meta charset="utf-8">
 <title>Приклади float та margin</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-body {
-  font-family: Arial, sans-serif;
-  background: #fdfdfd;
-  margin: 20px;
-}
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #fdfdfd; margin: 20px; }
 
-h1 {
-  font-size: 20px;
-  margin-bottom: 10px;
-}
+h1 { font-size: 20px; margin-bottom: 10px; }
 
-.block-section {
-  border: 1px dashed #bbb;
-  padding: 10px;
-  margin-bottom: 25px;
-  background: #fff;
-}
+.block-section { border: 1px dashed #bbb; padding: 10px; margin-bottom: 25px; background: #fff; }
 
-.row::after {
-  content: "";
-  display: block;
-  clear: both;
-}
+.row::after { content: ""; display: block; clear: both; }
 
-.box {
-  width: 120px;
-  height: 60px;
-  background: #e6f0ff;
-  border: 1px solid #90bfff;
-  text-align: center;
-  font-weight: bold;
-  color: #08457a;
-  margin: 8px;
-  padding: 5px;
-}
+.box { width: 120px; height: 60px; background: #e6f0ff; border: 1px solid #90bfff; text-align: center; font-weight: bold; color: #08457a; margin: 8px; padding: 5px; }
 
-.left {
-  float: left;
-}
-.right {
-  float: right;
-}
-.right-clear {
-  float: right;
-  clear: right;
-}
+.left { float: left; }
+.right { float: right; }
+.right-clear { float: right; clear: right; }
 
-.center {
-  width: 260px;
-  margin: 0 auto;
-}
-.center::after {
-  content: "";
-  display: block;
-  clear: both;
-}
+.center { width: 260px; margin: 0 auto; }
+.center::after { content: ""; display: block; clear: both; }
 
-.caption {
-  font-size: 14px;
-  color: #444;
-  margin-bottom: 6px;
-}
+.caption { font-size: 14px; color: #444; margin-bottom: 6px; }
 </style>
 </head>
 <body>
@@ -106,22 +60,28 @@ h1 {
 <div class="block-section">
   <div class="caption">4) Три праві (два з них підряд)</div>
   <div class="row">
-    <div class="box right">R1</div>
-    <div class="box right-clear">R2</div>
-    <div class="box right">R3</div>
+    <div class="box right">R2</div>
+    <div style="float:right;">
+      <div class="box">R1</div>
+      <div class="box right-clear">R3</div>
+    </div>
   </div>
 </div>
+
+
+
 
 <div class="block-section">
   <div class="caption">5) Три по центру (два один під одним)</div>
   <div class="row">
     <div class="center">
       <div class="box left">C1</div>
-      <div class="box right-clear">C2</div>
-      <div class="box left">C3</div>
+      <div class="box left" style="clear:left;">C2</div> <!-- под C1 -->
+      <div class="box right">C3</div> <!-- смещен вправо -->
     </div>
   </div>
 </div>
 
 </body>
 </html>
+
