@@ -58,29 +58,35 @@ h1 { font-size: 20px; margin-bottom: 10px; }
 </div>
 
 <div class="block-section">
-  <div class="caption">4) Три праві (два з них підряд)</div>
+  <div class="caption">4) Три праві (два з них один під одним)</div>
   <div class="row">
-    <div class="box right">R2</div>
-    <div style="float:right;">
+    
+    <div style="float:right; margin:8px 8px 8px 0;">
       <div class="box">R1</div>
-      <div class="box right-clear">R3</div>
+      <div class="box" style="clear:right; margin-top:8px;">R2</div>
     </div>
+
+    
+    <div class="box right">R3</div>
+
+    
   </div>
 </div>
 
-
-
-
-<div class="block-section">
+ <div class="block-section">
   <div class="caption">5) Три по центру (два один під одним)</div>
   <div class="row">
     <div class="center">
-      <div class="box left">C1</div>
-      <div class="box left" style="clear:left;">C2</div> 
-      <div class="box right">C3</div> 
+     
+      <div style="float:left; margin:8px 14px 8px 0;">
+        <div class="box">C1</div>
+        <div class="box" style="clear:left; margin-top:8px;">C2</div>
+      </div>
+
+      
+      <div class="box right">C3</div>
     </div>
   </div>
 </div>
-
 </body>
 </html>
